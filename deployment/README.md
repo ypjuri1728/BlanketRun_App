@@ -145,4 +145,58 @@ For the initial deployment:
 sam deploy --guided
 ```
 
-Configure the required deployment parameters, including the CloudFormation stack name, AWS
+Configure the required deployment parameters, including the CloudFormation stack name, AWS region, and IAM permissions.
+
+For subsequent deployments:
+
+```bash
+sam build
+sam deploy
+```
+
+After deployment, retrieve the API endpoint and resource outputs from the CloudFormation stack.
+
+## 7. Post-Deployment Verification
+
+After deploying the application:
+
+- Verify the frontend using its Amplify URL.
+- Confirm successful CloudFormation stack deployment.
+- Check API Gateway endpoints.
+- Verify the expected Lambda functions.
+- Check DynamoDB resources.
+- Test frontend-to-backend API communication.
+- Review CloudWatch logs if errors occur.
+
+## 8. Security and Configuration
+
+- Never commit AWS access keys, secret keys, passwords, or tokens.
+- Keep sensitive environment variables out of version control.
+- Review IAM permissions before deployment.
+- Verify the AWS region and target CloudFormation stack.
+- Configure CORS for the deployed frontend domain.
+- Keep deployment-specific configuration secure.
+
+## 9. Useful Resources
+
+- [AWS Amplify Documentation](https://docs.aws.amazon.com/amplify/)
+- [AWS SAM Documentation](https://docs.aws.amazon.com/serverless-application-model/)
+- [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/)
+- [Amazon API Gateway Documentation](https://docs.aws.amazon.com/apigateway/)
+- [Amazon DynamoDB Documentation](https://docs.aws.amazon.com/dynamodb/)
+
+## 10. Project Information
+
+**Project:** BlanketRun
+
+**Category:** Social Impact / Community Support
+
+**Purpose:** Connecting blanket and jacket donors with shelters and NGOs.
+
+**Event:** AWS Winter Hacks
+
+**Repository:** [ypjuri1728/BlanketRun_App](https://github.com/ypjuri1728/BlanketRun_App)
+
+---
+
+**BlanketRun – Connecting generosity with communities in need.**
