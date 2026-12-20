@@ -1,29 +1,36 @@
 # BlanketRun – Frontend
 
+**Connecting clothing donors with communities in need.**
+
 ## Overview
 
-BlanketRun is a social-impact platform designed to connect clothing donors with shelters and NGOs that need essential winter supplies, such as blankets and jackets.
+BlanketRun is a social-impact platform designed to connect clothing donors with shelters and NGOs that need essential winter supplies, including blankets and jackets.
 
-The frontend provides an interface for users to explore donations, manage available stock, view pickup requests, and access AI-assisted matching features.
+This repository contains the frontend application, which provides the user interface for exploring available stock, discovering shelters, managing pickup requests, and accessing AI-assisted features.
 
 ## Features
 
 - **Dashboard:** View platform activity and key information.
-- **Authentication:** Login and registration interfaces.
-- **Donation & Stock Management:** View and manage available donation stock.
+- **User Authentication:** Login and registration interfaces.
+- **Stock Management:** View, filter, and manage available stock.
 - **Pickup Management:** Browse pickup opportunities and claim pickups.
 - **Shelter Discovery:** Explore shelter information.
-- **AI-Assisted Features:** Request parsing, match suggestions, match explanations, and insights.
-- **Responsive UI:** Organized interface with reusable React components.
+- **AI-Assisted Features:** Request parsing, matching suggestions, match explanations, and insights.
+- **Reusable UI Components:** Component-based architecture for organized and maintainable development.
 
-## Tech Stack
+## Technology Stack
 
-- React
-- JavaScript
-- Vite
-- HTML5
-- CSS3
-- REST API integration
+| Technology | Purpose |
+|---|---|
+| React 19 | Frontend library |
+| Vite 8 | Development server and build tool |
+| JavaScript | Application programming |
+| Tailwind CSS 4 | Styling |
+| React Router 7 | Application routing |
+| Axios | HTTP requests |
+| Recharts | Data visualization |
+| Lucide React | Icons |
+| React Hot Toast | Notifications |
 
 ## Project Structure
 
@@ -59,43 +66,56 @@ frontend/
 - Node.js
 - npm
 
-### Installation
-
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/ypjuri1728/BlanketRun_App.git
 ```
 
-Navigate to the frontend directory:
+### 2. Navigate to the Frontend Directory
 
 ```bash
 cd BlanketRun_App/frontend
 ```
 
-Install dependencies:
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Run the Development Server
+### 4. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+Open the local development URL displayed in your terminal.
 
-### Build for Production
+## Available Scripts
 
-```bash
-npm run build
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run lint` | Runs ESLint checks |
+| `npm run preview` | Previews the production build |
 
-## API Integration
+## Application Architecture
 
-The frontend contains a service layer for communicating with the backend APIs.
+The frontend follows a component-based architecture:
+
+- **Pages:** Application screens and routes.
+- **Components:** Reusable interface elements organized by functionality.
+- **Context:** Shared application state and authentication context.
+- **Hooks:** Reusable application logic.
+- **Services:** API communication and service handling.
+- **Data:** Application constants and mock data.
+- **Utils:** Helper functions and formatting utilities.
+
+## Backend Integration
+
+The frontend includes a service layer for backend communication.
 
 Relevant files:
 
@@ -103,15 +123,16 @@ Relevant files:
 - `src/services/authService.js`
 - `src/services/mockApi.js`
 
-The application also includes mock data for development and testing.
+Mock data and API utilities are also included for development. Backend connectivity depends on the API configuration and deployment environment.
 
-## Team Project
+## Main Repository
 
-BlanketRun was developed as a collaborative project for AWS Winter Hacks.
+**GitHub:** https://github.com/ypjuri1728/BlanketRun_App
 
-**Project Repository:**  
-https://github.com/ypjuri1728/BlanketRun_App
+The main repository contains both frontend and backend implementations.
 
----
+## Project
 
-*BlanketRun – Connecting generosity with communities in need.*
+Developed as a collaborative project for **AWS Winter Hacks**.
+
+**BlanketRun – Connecting generosity with communities in need.**
